@@ -228,11 +228,12 @@ public partial class MainForm
     {
         _splitContainer = new SplitContainer
         {
+            Size = new Size(1120, 600),
             Dock = DockStyle.Fill,
             Orientation = Orientation.Vertical,
-            SplitterDistance = 330,
             Panel1MinSize = 260,
             Panel2MinSize = 480,
+            SplitterDistance = 330,
             BackColor = Color.FromArgb(226, 232, 240),
             SplitterWidth = 5
         };
