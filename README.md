@@ -131,6 +131,6 @@ YMH219-NotepadApp/
 ## Öğrenci Bilgileri
 
 - **Adı Soyadı:** Kerem Küçük
-- **Öğrenci Numarası:** *[Öğrenci numaranızı buraya ekleyebilirsiniz]*
+- **Öğrenci Numarası:** *[250541097]*
 - **Ders:** YMH 219 — Nesne Tabanlı Programlama
 - **GitHub Deposu:** https://github.com/keremkck23/YMH219-NotepadApp
